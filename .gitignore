@@ -1,0 +1,36 @@
+# Claude Code local settings
+.claude/settings.local.json
+
+# Environment & Secrets
+.env
+.env.*
+secrets/
+*.key
+*.pem
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+
+# Build outputs
+node_modules/
+dist/
+build/
+out/
+
+# Temp
+tmp/
+temp/
+*.tmp
+*.log
+
+# Large binaries
+*.zip
+*.tar.gz
+*.exe
+*.dll

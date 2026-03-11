@@ -1,0 +1,51 @@
+# Build outputs
+node_modules/
+dist/
+build/
+out/
+*.bundle.js
+
+# Dependencies & lock files
+*.lock
+yarn.lock
+pnpm-lock.yaml
+package-lock.json
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+.env.production
+secrets/
+
+# Logs & Caches
+*.log
+logs/
+coverage/
+.cache/
+.turbo/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated / Temp
+tmp/
+temp/
+*.tmp
+.next/
+.nuxt/
+
+# Large binary files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+*.exe
+*.dll
+*.so
+*.dylib
